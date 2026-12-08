@@ -1,7 +1,7 @@
 # 🥁 Drum Action Recognition
 
 드러머의 **3D 관절 움직임만으로** 지금 어떤 드럼 동작을 치는지 인식하는 AI 프로젝트입니다.
-(AI & Machine Learning 기말 프로젝트 · Video-based Human Action Recognition)
+(AI & Machine Learning 기말 프로젝트)
 
 ## 목적
 소규모 공연·합주실에는 곡 흐름에 맞춰 조명을 바꿔 줄 사람이 없습니다. 곡의 분위기가 바뀌는 순간(빌드업 · 전환 · 클라이맥스)은 대부분 드러머가 만들기 때문에, 드러머의 동작을 알면 조명을 자동으로 연출할 수 있습니다.
