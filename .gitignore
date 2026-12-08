@@ -1,0 +1,14 @@
+# 원본 영상은 업로드하지 않음 (키포인트 .npz만 업로드)
+*.mp4
+*.MP4
+*.mov
+*.MOV
+*.avi
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.ipynb_checkpoints/
+.DS_Store
