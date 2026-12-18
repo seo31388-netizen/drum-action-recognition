@@ -1,0 +1,13 @@
+{
+  "tag": "E1",
+  "cfg": {},
+  "labels": [
+    "crash",
+    "fill",
+    "hihat",
+    "snare"
+  ],
+  "scale": 1.0,
+  "n_feat": 99,
+  "note": "seed 42, 정면(+뒷면) 영상으로 학습한 모델"
+}

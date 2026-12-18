@@ -1,0 +1,25 @@
+{
+  "tag": "E4b",
+  "cfg": {
+    "joints": "upper",
+    "feature": "motion",
+    "augment": [
+      -90,
+      -60,
+      -30,
+      30,
+      60,
+      90
+    ],
+    "model": "cnn"
+  },
+  "labels": [
+    "crash",
+    "fill",
+    "hihat",
+    "snare"
+  ],
+  "scale": 13.974926961497289,
+  "n_feat": 42,
+  "note": "seed 42, 정면(+뒷면) 영상으로 학습한 모델"
+}

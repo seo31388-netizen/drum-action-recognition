@@ -1,0 +1,26 @@
+{
+  "tag": "E5",
+  "cfg": {
+    "joints": "upper",
+    "feature": "motion",
+    "augment": [
+      -90,
+      -60,
+      -30,
+      30,
+      60,
+      90
+    ],
+    "model": "cnn",
+    "extra": "youtube"
+  },
+  "labels": [
+    "crash",
+    "fill",
+    "hihat",
+    "snare"
+  ],
+  "scale": 19.778298350852204,
+  "n_feat": 42,
+  "note": "seed 42, 정면(+뒷면) 영상 + 공개 영상 조각으로 학습한 모델"
+}

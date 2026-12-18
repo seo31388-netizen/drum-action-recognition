@@ -1,0 +1,37 @@
+[실험5] 공개 영상(다른 드러머) 추가.  seed 5개 평균.  출발 설정(E4b): {'joints': 'upper', 'feature': 'motion', 'augment': [-90, -60, -30, 30, 60, 90], 'model': 'cnn'}
+
+공개 영상 조각
+  fill   fill_yt_lGfJQeq0G0Q_229-246          프레임  405  조각  26
+  hihat  hihat_yt_0AiDJfSNKWg_395-420         프레임  600  조각  39
+  hihat  hihat_yt_0AiDJfSNKWg_641-666         프레임  600  조각  39
+  hihat  hihat_yt_0AiDJfSNKWg_71-96           프레임  600  조각  39
+  snare  snare_yt_Fj0SeWV5d_c_30-55           프레임  600  조각  39
+  snare  snare_yt_Pbjnx6CRYmw_195-220         프레임  600  조각  39
+  snare  snare_yt_S2_P3MSY1pk_256-272         프레임  384  조각  24
+  snare  snare_yt_S2_P3MSY1pk_332-350         프레임  432  조각  27
+  -> crash  직접 찍은 학습 조각(정면+뒷면)  56개,  공개 영상 조각   0개 (영상 0개)
+  -> fill   직접 찍은 학습 조각(정면+뒷면)  59개,  공개 영상 조각  26개 (영상 1개)
+  -> hihat  직접 찍은 학습 조각(정면+뒷면)  29개,  공개 영상 조각 117개 (영상 1개)
+  -> snare  직접 찍은 학습 조각(정면+뒷면)  59개,  공개 영상 조각 129개 (영상 3개)
+
+[E4b] 공개 영상 없이 학습 (기존 최종 모델과 같은 설정). 공개 영상은 평가에만 쓴다.
+  ① 처음 보는 각도 78.6% (±2.1) [정면→측면 71.6 / 측면→정면 85.6]   ② 세션 2 정면 83.9% (±2.3)   ③ 세션 2 뒷면 56.9% (±3.7)
+  ④ 다른 드러머(공개 영상 전체) 46.0% (±0.8)   [122초]
+     클래스별 recall: fill 66.9%, hihat 17.9%, snare 67.3%
+
+[E5] 학습 데이터에 공개 영상 조각 추가
+  ① 처음 보는 각도 71.1% (±1.8) [정면→측면 74.0 / 측면→정면 68.2]   ② 세션 2 정면 84.1% (±1.2)   ③ 세션 2 뒷면 47.8% (±3.1)   학습 조각 3325개 [282초]
+     ① 처음 보는 각도 클래스별 recall  E4b: crash 91.7, fill 67.8, hihat 59.3, snare 87.6   E5: crash 85.3, fill 64.2, hihat 49.0, snare 77.6
+     ② 세션 2 정면 클래스별 recall  E4b: crash 98.1, fill 95.2, hihat 46.2, snare 100.0   E5: crash 94.8, fill 98.1, hihat 46.2, snare 100.0
+     ③ 세션 2 뒷면 클래스별 recall  E4b: crash 55.0, fill 91.8, hihat 32.5, snare 58.7   E5: crash 20.0, fill 89.1, hihat 28.7, snare 42.7
+
+[E5] ④ 다른 드러머: 공개 영상을 하나씩 빼고 학습해서 뺀 영상을 맞히기
+  ④ 다른 드러머 48.8% (±3.6)   [748초]
+     뺀 영상 0AiDJfSNKWg: 13.3% (조각 117개)
+     뺀 영상 Fj0SeWV5d_c: 100.0% (조각 39개)
+     뺀 영상 Pbjnx6CRYmw: 42.6% (조각 39개)
+     뺀 영상 S2_P3MSY1pk: 95.7% (조각 51개)
+     뺀 영상 lGfJQeq0G0Q: 48.5% (조각 26개)
+     클래스별 recall: fill 48.5%, hihat 13.3%, snare 80.9%
+
+결과 저장: C:\drum_project\results\exp5_summary.md
