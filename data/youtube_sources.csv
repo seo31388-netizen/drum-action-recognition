@@ -1,0 +1,13 @@
+﻿use,class,video_id,start,end,url,title,channel,note,detect_rate,arm_visibility
+1,snare,Fj0SeWV5d_c,30,55,https://www.youtube.com/watch?v=Fj0SeWV5d_c,Single Stroke Roll: Rudiment Breakdown by Dr. John Wooton,Vic Firth,서서 스네어 하나를 양손 번갈아 치는 싱글 스트로크 롤. 정면,1.00,0.92
+1,snare,Pbjnx6CRYmw,195,220,https://www.youtube.com/watch?v=Pbjnx6CRYmw,"하루 10분 드럼 패드 연습 / 8,16분 음표",최요한 드럼 스튜디오,"드럼 세트 앞 연습 패드를 양손 번갈아 8분·16분음표, 화면 표시 90 BPM. 정면 약간 옆",1.00,0.99
+1,snare,S2_P3MSY1pk,256,272,https://www.youtube.com/watch?v=S2_P3MSY1pk,싱글스트로크 무조건 좋아집니다! 하루10분 손 연습,탁선생의 쿵치타치 : 드럼기초레슨,연습 패드를 양손 번갈아 치는 싱글 스트로크. 정면,1.00,1.00
+1,snare,S2_P3MSY1pk,332,350,https://www.youtube.com/watch?v=S2_P3MSY1pk,싱글스트로크 무조건 좋아집니다! 하루10분 손 연습,탁선생의 쿵치타치 : 드럼기초레슨,같은 영상의 다른 구간 (빠르게·느리게 번갈아),1.00,1.00
+1,hihat,0AiDJfSNKWg,71,96,https://www.youtube.com/watch?v=0AiDJfSNKWg,Your First Drum Lesson,Jeff Randall,"화면 악보가 하이햇 8분음표만인 구간(Round 1). 오른손만, 측면",1.00,0.56
+1,hihat,0AiDJfSNKWg,395,420,https://www.youtube.com/watch?v=0AiDJfSNKWg,Your First Drum Lesson,Jeff Randall,같은 영상 Round 2의 하이햇만 구간 (더 빠름),1.00,0.54
+1,hihat,0AiDJfSNKWg,641,666,https://www.youtube.com/watch?v=0AiDJfSNKWg,Your First Drum Lesson,Jeff Randall,같은 영상 Round 3의 하이햇만 구간 (더 빠름),1.00,0.56
+0,fill,tYrckTYOTd0,95,109,https://www.youtube.com/watch?v=tYrckTYOTd0,15 Must-Know Tom Beats,Jeff Randall,"탐 비트(16분음표로 탐 사이를 이동, 킥 포함). 측면 → 버림: 팔꿈치·손목 visibility 0.25 (기준 0.5 미만, 어두운 옷과 배경)",0.99,0.25
+0,fill,tYrckTYOTd0,194,208,https://www.youtube.com/watch?v=tYrckTYOTd0,15 Must-Know Tom Beats,Jeff Randall,"같은 영상의 다른 탐 비트 → 버림: 팔꿈치·손목 visibility 0.35 (기준 0.5 미만, 어두운 옷과 배경)",1.00,0.35
+0,fill,tYrckTYOTd0,213,229,https://www.youtube.com/watch?v=tYrckTYOTd0,15 Must-Know Tom Beats,Jeff Randall,"같은 영상의 다른 탐 비트 → 버림: 팔꿈치·손목 visibility 0.15 (기준 0.5 미만, 어두운 옷과 배경)",1.00,0.15
+0,fill,tYrckTYOTd0,239,256,https://www.youtube.com/watch?v=tYrckTYOTd0,15 Must-Know Tom Beats,Jeff Randall,"같은 영상의 다른 탐 비트 → 버림: 팔꿈치·손목 visibility 0.07 (기준 0.5 미만, 어두운 옷과 배경)",1.00,0.07
+1,fill,lGfJQeq0G0Q,229.5,246.5,https://www.youtube.com/watch?v=lGfJQeq0G0Q,Can’t Go Fast Around The Drums? Try This,Dave Major,스네어에서 탐으로 돌아가며 치는 구간. 측면,0.99,0.61
